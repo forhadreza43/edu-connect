@@ -1,0 +1,28 @@
+{
+  "name": "my-app",
+  "module": "index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run index.ts",
+    "format": "prettier --write .",
+    "prepare": "husky"
+  },
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "baseline-browser-mapping": "^2.8.32",
+    "concurrently": "^9.2.1",
+    "husky": "^9.1.7",
+    "prettier": "^3.6.2"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "dependencies": {
+    "cors": "^2.8.5",
+    "lint-staged": "^16.2.7"
+  }
+}
